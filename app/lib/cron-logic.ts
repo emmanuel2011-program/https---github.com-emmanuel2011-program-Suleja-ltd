@@ -11,7 +11,7 @@ export async function sendDailyReminders() {
   try {
     // 1. UPDATED QUERY: 
     // Targets loans where the repayment_date is EXACTLY tomorrow.
-    const overdueLoans = await sql`
+  const overdueLoans = await sql`
   SELECT 
     email, 
     first_name, 
